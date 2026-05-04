@@ -1,0 +1,41 @@
+data:
+  root: data_preprocessed_biomed
+  dataset: medqa_usmle
+  kg: ddb
+  split: dev
+  max_samples: 500
+
+experiment:
+  setting: baseline
+  output_dir: experiments
+  results_dir: results
+  random_seed: 13
+
+pruning:
+  enabled: false
+  prompt_version: v1_basic
+  threshold: 0.45
+  max_nodes_per_prompt: 40
+  keep_question_entities: true
+  keep_answer_entities: true
+  keep_top_cid2score: 3
+
+llm:
+  mode: gemini
+  model: gemini-2.5-flash-lite
+  temperature: 0.0
+  max_retries: 5
+  request_timeout: 180
+  sleep_seconds: 0.0
+  use_cache: true
+  fallback_on_error: true
+  raw_log_dir: logs/llm_raw
+
+baseline:
+  scoring: lexical_graph
+  use_cid2score: true
+  graph_distance_weight: 0.15
+
+noise:
+  levels: [0.0, 0.1, 0.2, 0.3]
+  seed: 7

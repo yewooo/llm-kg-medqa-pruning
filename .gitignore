@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+logs/
+experiments/
+data_preprocessed_biomed/
+results/pruned_graphs/
+results/plots/*.png

@@ -1,0 +1,4 @@
+setting,split,avg_nodes_before,avg_nodes_after,avg_pruning_ratio,parse_failure_rate
+baseline,dev,26.462,26.462,0.0,0.0
+llm_v1_basic,dev,26.462,6.9365,0.5099840613210535,0.003
+llm_v2_optimized,dev,26.462,9.1785,0.4133875450596871,0.003

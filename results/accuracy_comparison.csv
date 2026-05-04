@@ -1,0 +1,4 @@
+num_samples,accuracy,setting,split
+500.0,0.266,llm_v2_optimized,dev
+500.0,0.276,llm_v1_basic,dev
+500.0,0.28200000000000003,baseline,dev

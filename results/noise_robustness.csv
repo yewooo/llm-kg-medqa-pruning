@@ -1,0 +1,9 @@
+setting,split,max_samples,noise_level,accuracy,avg_pruning_ratio,parse_failure_rate,mandatory_failure_rate
+baseline_noisy,dev,100,0.0,0.25,0.0,0.0,0.0
+v2_pruned_noisy,dev,100,0.0,0.31,0.50560763807426,0.0,0.0
+baseline_noisy,dev,100,0.1,0.26,0.0,0.0,0.0
+v2_pruned_noisy,dev,100,0.1,0.3,0.5697643593530517,0.0,0.0
+baseline_noisy,dev,100,0.2,0.26,0.0,0.0,0.0
+v2_pruned_noisy,dev,100,0.2,0.29,0.58603674617923,0.0,0.0
+baseline_noisy,dev,100,0.3,0.25,0.0,0.0,0.0
+v2_pruned_noisy,dev,100,0.3,0.25,0.6103341189605429,0.0025,0.0

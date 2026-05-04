@@ -1,0 +1,3 @@
+setting,split,avg_input_tokens,avg_output_tokens,total_tokens
+llm_v2_optimized,dev,691.6795,606.125,2595609
+llm_v1_basic,dev,617.2555,735.2055,2704922

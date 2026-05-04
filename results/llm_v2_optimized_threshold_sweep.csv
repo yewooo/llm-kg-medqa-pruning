@@ -1,0 +1,11 @@
+setting,split,max_samples,threshold,accuracy,avg_pruning_ratio,parse_failure_rate
+llm_v2_optimized,dev,500,0.2,0.266,0.4133875450596865,0.003
+llm_v2_optimized,dev,500,0.25,0.284,0.5016055069326353,0.003
+llm_v2_optimized,dev,500,0.3,0.284,0.5016693921310996,0.003
+llm_v2_optimized,dev,500,0.35,0.284,0.5016999808190565,0.003
+llm_v2_optimized,dev,500,0.4,0.284,0.5016999808190565,0.003
+llm_v2_optimized,dev,500,0.45,0.284,0.5016999808190565,0.003
+llm_v2_optimized,dev,500,0.5,0.284,0.5016999808190565,0.003
+llm_v2_optimized,dev,500,0.55,0.256,0.536152912456133,0.003
+llm_v2_optimized,dev,500,0.6,0.256,0.536152912456133,0.003
+llm_v2_optimized,dev,500,0.7,0.256,0.5361657329689534,0.003
